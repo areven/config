@@ -58,7 +58,6 @@ const stylelintConfig: Config = {
       ignore: ['consecutive-duplicates-with-different-syntaxes']
     }],
     'declaration-block-no-shorthand-property-overrides': true,
-    'declaration-block-single-line-max-declarations': 1,
     'declaration-property-value-keyword-no-deprecated': true,
     'declaration-property-value-no-unknown': true,
     'font-family-name-quotes': 'always-where-recommended',

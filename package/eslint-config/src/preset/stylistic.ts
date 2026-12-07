@@ -40,7 +40,7 @@ export const eslintPresetStylistic: Linter.RulesRecord = {
     }
   ],
   '@stylistic/no-mixed-spaces-and-tabs': 'error',
-  '@stylistic/no-multi-spaces': ['error', {exceptions: {Property: false}}],
+  '@stylistic/no-multi-spaces': ['error', {exceptions: {Property: false, ImportAttribute: true}}],
   '@stylistic/no-multiple-empty-lines': ['error', {max: 2, maxBOF: 0, maxEOF: 0}],
   '@stylistic/no-trailing-spaces': 'error',
   '@stylistic/no-whitespace-before-property': 'error',

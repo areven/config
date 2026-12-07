@@ -55,8 +55,8 @@
     "@areven/eslint-config": "^3.7.0",
     "eslint-plugin-jsx-a11y": "6.10.2",
     "eslint-plugin-react": "7.37.5",
-    "eslint-plugin-react-hooks": "7.0.1",
-    "globals": "17.4.0"
+    "eslint-plugin-react-hooks": "7.1.1",
+    "globals": "17.15.0"
   },
   "peerDependencies": {
     "eslint": ">=9 <10",

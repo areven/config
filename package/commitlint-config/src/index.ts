@@ -47,3 +47,4 @@ const commitlintConfig: UserConfig = {
 };
 
 export default commitlintConfig;
+export const rules: UserConfig['rules'] = commitlintConfig.rules;

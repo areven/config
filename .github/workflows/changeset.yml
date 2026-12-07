@@ -56,15 +56,15 @@ jobs:
           EOF
       - name: Publish or create a PR
         id: changesets
-        uses: changesets/action@v1
+        uses: changesets/action@v2
         with:
-          title: 'chore: release packages'
-          commit: 'chore: release packages'
-          publish: ./script/ci-changeset-publish.sh
-          version: ./script/ci-changeset-version.sh
-          setupGitUser: false
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          pr-title: 'chore: release packages'
+          commit-message: 'chore: release packages'
+          publish-script: ./script/ci-changeset-publish.sh
+          version-script: ./script/ci-changeset-version.sh
+          push-with-git-cli: true
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
       - name: Set the output flags
         id: flags
