@@ -1,5 +1,13 @@
 # @areven/eslint-config-next
 
+## 3.3.2
+
+### Patch Changes
+
+- e260bd0: Ignored temporary build directories used during atomic workspace builds
+- Updated dependencies [e260bd0]
+  - @areven/eslint-config@3.7.2
+
 ## 3.3.1
 
 ### Patch Changes
