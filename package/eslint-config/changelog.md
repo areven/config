@@ -1,5 +1,11 @@
 # @areven/eslint-config
 
+## 3.7.1
+
+### Patch Changes
+
+- 7b95966: Upgraded package dependencies and adopted stylistic 6 indentation for multiline property values
+
 ## 3.7.0
 
 ### Minor Changes
