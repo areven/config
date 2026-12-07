@@ -18,6 +18,7 @@ export const eslintConfig: Linter.Config[] = [
   {
     ignores: [
       '.build/',
+      '.build.*/',
       '.cache/',
       '.dist/',
       '.expo/',
