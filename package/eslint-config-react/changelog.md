@@ -1,5 +1,13 @@
 # @areven/eslint-config-react
 
+## 5.0.1
+
+### Patch Changes
+
+- 7b95966: Upgraded package dependencies and adopted stylistic 6 indentation for multiline property values
+- Updated dependencies [7b95966]
+  - @areven/eslint-config@3.7.1
+
 ## 5.0.0
 
 ### Major Changes

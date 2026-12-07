@@ -1,5 +1,16 @@
 # @areven/stylelint-config-scss
 
+## 4.1.0
+
+### Minor Changes
+
+- 7b95966: Added support for stylelint 18 and removed the 'declaration-block-single-line-max-declarations' rule
+
+### Patch Changes
+
+- Updated dependencies [7b95966]
+  - @areven/stylelint-config@4.1.0
+
 ## 4.0.0
 
 ### Major Changes

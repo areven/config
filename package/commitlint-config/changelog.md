@@ -1,5 +1,11 @@
 # @areven/commitlint-config
 
+## 1.0.4
+
+### Patch Changes
+
+- 7b95966: Fixed loading the commitlint config through 'extends'
+
 ## 1.0.3
 
 ### Patch Changes
